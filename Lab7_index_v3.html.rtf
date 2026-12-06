@@ -1,0 +1,639 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 \
+<!DOCTYPE html>\
+<html lang="en">\
+<head>\
+    <meta charset="UTF-8">\
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">\
+    <title>OSC Student Hub | University of Utah</title>\
+\
+    <!-- Bootstrap -->\
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"\
+          rel="stylesheet">\
+\
+    <style>\
+        body \{\
+            font-family: Arial, sans-serif;\
+            background: #f8f9fa;\
+            color: #333;\
+        \}\
+\
+        .navbar, footer \{\
+            background: #222;\
+        \}\
+\
+        .navbar-brand, .nav-link \{\
+            color: white !important;\
+        \}\
+\
+        .hero \{\
+            background: linear-gradient(135deg, #cc0000, #780000);\
+            color: white;\
+            text-align: center;\
+            padding: 85px 20px;\
+        \}\
+\
+        .hero h1 \{\
+            font-size: 3rem;\
+            font-weight: bold;\
+        \}\
+\
+        .section-padding \{\
+            padding: 60px 20px;\
+        \}\
+\
+        .info-card, .feature-card \{\
+            background: white;\
+            padding: 25px;\
+            border-radius: 12px;\
+            height: 100%;\
+            box-shadow: 0 4px 12px rgba(0,0,0,.08);\
+        \}\
+\
+        .info-card h3, .feature-card h3 \{\
+            color: #cc0000;\
+        \}\
+\
+        .section-title \{\
+            text-align: center;\
+            margin-bottom: 35px;\
+        \}\
+\
+        .update-item \{\
+            border-left: 4px solid #cc0000;\
+            padding-left: 15px;\
+            margin-bottom: 25px;\
+        \}\
+\
+        .btn-danger \{\
+            background: #cc0000;\
+        \}\
+\
+        footer \{\
+            color: white;\
+            padding: 30px;\
+            text-align: center;\
+        \}\
+\
+        footer a \{\
+            color: #ffb3b3;\
+        \}\
+\
+        @media (max-width: 768px) \{\
+            .hero h1 \{\
+                font-size: 2.2rem;\
+            \}\
+        \}\
+    </style>\
+</head>\
+\
+<body>\
+\
+<!-- Navigation -->\
+<nav class="navbar navbar-expand-lg navbar-dark">\
+    <div class="container">\
+        <a class="navbar-brand fw-bold" href="#home">OSC Student Hub</a>\
+\
+        <button class="navbar-toggler" data-bs-toggle="collapse"\
+                data-bs-target="#navMenu" aria-label="Toggle navigation">\
+            <span class="navbar-toggler-icon"></span>\
+        </button>\
+\
+        <div class="collapse navbar-collapse" id="navMenu">\
+            <ul class="navbar-nav ms-auto">\
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>\
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>\
+                <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>\
+                <li class="nav-item"><a class="nav-link" href="#decision">Decision Aid</a></li>\
+                <li class="nav-item"><a class="nav-link" href="#advising">Advising</a></li>\
+                <li class="nav-item"><a class="nav-link" href="#updates">Information</a></li>\
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>\
+            </ul>\
+        </div>\
+    </div>\
+</nav>\
+\
+<!-- Hero -->\
+<section class="hero" id="home">\
+    <div class="container">\
+        <h1>Operations & Supply Chain</h1>\
+        <p class="lead mt-3">\
+            Your central hub for OSC course planning, degree requirements,\
+            academic advising, and student resources.\
+        </p>\
+        <a href="#decision" class="btn btn-light btn-lg mt-3">\
+            Plan Your Courses\
+        </a>\
+    </div>\
+</section>\
+\
+<!-- Original About Section -->\
+<section class="section-padding" id="about">\
+    <div class="container">\
+        <h2 class="section-title">About the Process</h2>\
+\
+        <div class="row g-4">\
+            <div class="col-md-4">\
+                <div class="info-card">\
+                    <h3>Who Uses It?</h3>\
+                    <p>\
+                        OSC students, academic advisors, and faculty use\
+                        course planning resources to coordinate degree\
+                        progress and academic schedules.\
+                    </p>\
+                </div>\
+            </div>\
+\
+            <div class="col-md-4">\
+                <div class="info-card">\
+                    <h3>How It Works</h3>\
+                    <p>\
+                        Students review degree requirements, check\
+                        prerequisites, explore available courses,\
+                        and meet with advisors before registering.\
+                    </p>\
+                </div>\
+            </div>\
+\
+            <div class="col-md-4">\
+                <div class="info-card">\
+                    <h3>Current Challenges</h3>\
+                    <p>\
+                        Course information is spread across different\
+                        university resources. Students may have difficulty\
+                        finding everything needed to build a schedule.\
+                    </p>\
+                </div>\
+            </div>\
+        </div>\
+    </div>\
+</section>\
+\
+<!-- Original Searchable Course Table -->\
+<section class="section-padding bg-white" id="courses">\
+    <div class="container">\
+        <h2 class="section-title">OSC Course Information</h2>\
+\
+        <label for="courseSearch" class="form-label fw-bold">\
+            Search Courses\
+        </label>\
+\
+        <input type="text" id="courseSearch" class="form-control mb-3"\
+               placeholder="Search courses, codes, or requirements...">\
+\
+        <div class="table-responsive">\
+            <table class="table table-striped table-hover">\
+                <thead class="table-dark">\
+                    <tr>\
+                        <th>Course</th>\
+                        <th>Course Name</th>\
+                        <th>Requirement</th>\
+                    </tr>\
+                </thead>\
+                <tbody id="courseTable">\
+                    <tr>\
+                        <td>OSC 2030</td>\
+                        <td>Operations and Supply Chain Management</td>\
+                        <td>OSC Core</td>\
+                    </tr>\
+                    <tr>\
+                        <td>OSC 3440</td>\
+                        <td>Supply Chain Analytics</td>\
+                        <td>OSC Core</td>\
+                    </tr>\
+                    <tr>\
+                        <td>QAMO 2010</td>\
+                        <td>Business Statistics</td>\
+                        <td>Business Core</td>\
+                    </tr>\
+                    <tr>\
+                        <td>IS 2010</td>\
+                        <td>Information Systems</td>\
+                        <td>Business Core</td>\
+                    </tr>\
+                    <tr>\
+                        <td>MGT 1000</td>\
+                        <td>Foundations of Business</td>\
+                        <td>Business Core</td>\
+                    </tr>\
+                    <tr>\
+                        <td>OSC Elective</td>\
+                        <td>Supply Chain Elective</td>\
+                        <td>Elective</td>\
+                    </tr>\
+                </tbody>\
+            </table>\
+        </div>\
+\
+        <p id="searchResults" class="text-muted small">\
+            Showing all courses.\
+        </p>\
+\
+        <p class="small text-muted">\
+            Sample information only. Verify official course requirements\
+            and prerequisites through the University catalog.\
+        </p>\
+\
+        <a href="https://catalog.utah.edu/" target="_blank"\
+           rel="noopener noreferrer">Official University Catalog</a>\
+    </div>\
+</section>\
+\
+<!-- NEW FEATURE 1: Interactive Course Planning Decision Aid -->\
+<section class="section-padding" id="decision">\
+    <div class="container">\
+        <h2 class="section-title">Course Planning Decision Aid</h2>\
+\
+        <div class="row">\
+            <div class="col-lg-8 mx-auto">\
+                <div class="feature-card">\
+\
+                    <p>\
+                        Answer a few questions to receive a suggested\
+                        course-planning direction.\
+                    </p>\
+\
+                    <form id="decisionForm">\
+\
+                        <div class="mb-3">\
+                            <label for="goal" class="form-label fw-bold">\
+                                What is your main academic goal?\
+                            </label>\
+                            <select id="goal" class="form-select" required>\
+                                <option value="">Select a goal</option>\
+                                <option value="core">Complete business core requirements</option>\
+                                <option value="osc">Focus on OSC major courses</option>\
+                                <option value="elective">Explore electives or interests</option>\
+                                <option value="graduate">Prepare for graduation</option>\
+                            </select>\
+                        </div>\
+\
+                        <div class="mb-3">\
+                            <label for="completed" class="form-label fw-bold">\
+                                Which courses have you completed?\
+                            </label>\
+                            <select id="completed" class="form-select" required>\
+                                <option value="">Select an option</option>\
+                                <option value="intro">Introductory business courses</option>\
+                                <option value="stats">Business statistics</option>\
+                                <option value="osc">OSC core courses</option>\
+                                <option value="multiple">Several core requirements</option>\
+                                <option value="none">Still completing prerequisites</option>\
+                            </select>\
+                        </div>\
+\
+                        <div class="mb-3">\
+                            <label for="workload" class="form-label fw-bold">\
+                                What workload are you looking for?\
+                            </label>\
+                            <select id="workload" class="form-select" required>\
+                                <option value="">Select a preference</option>\
+                                <option value="balanced">Balanced workload</option>\
+                                <option value="challenging">More challenging schedule</option>\
+                                <option value="flexible">Flexible schedule</option>\
+                            </select>\
+                        </div>\
+\
+                        <button type="submit" class="btn btn-danger">\
+                            Get My Recommendation\
+                        </button>\
+                    </form>\
+\
+                    <!-- Interactive decision aid output -->\
+                    <div id="decisionResult" class="alert alert-info mt-4 d-none"\
+                         aria-live="polite">\
+                    </div>\
+\
+                    <p class="small text-muted mt-3">\
+                        Recommendations are examples, not official degree\
+                        evaluations. Confirm course eligibility and\
+                        prerequisites with an academic advisor.\
+                    </p>\
+\
+                </div>\
+            </div>\
+        </div>\
+    </div>\
+</section>\
+\
+<!-- Original Advising Form with NEW Validation and Success Message -->\
+<section class="section-padding bg-white" id="advising">\
+    <div class="container">\
+        <h2 class="section-title">Online Advising Request</h2>\
+\
+        <div class="row">\
+            <div class="col-lg-8 mx-auto">\
+                <div class="feature-card">\
+\
+                    <form id="advisingForm" novalidate>\
+\
+                        <div class="mb-3">\
+                            <label for="studentName" class="form-label">\
+                                Full Name\
+                            </label>\
+                            <input type="text" id="studentName"\
+                                   class="form-control" required>\
+                            <div class="invalid-feedback">\
+                                Please enter your name.\
+                            </div>\
+                        </div>\
+\
+                        <div class="mb-3">\
+                            <label for="studentEmail" class="form-label">\
+                                University Email\
+                            </label>\
+                            <input type="email" id="studentEmail"\
+                                   class="form-control" required>\
+                            <div class="invalid-feedback">\
+                                Please enter a valid email address.\
+                            </div>\
+                        </div>\
+\
+                        <div class="mb-3">\
+                            <label for="topic" class="form-label">\
+                                Advising Topic\
+                            </label>\
+                            <select id="topic" class="form-select" required>\
+                                <option value="">Choose a topic</option>\
+                                <option>Course Planning</option>\
+                                <option>Degree Requirements</option>\
+                                <option>Prerequisites</option>\
+                                <option>Graduation Planning</option>\
+                                <option>Study Abroad</option>\
+                                <option>Other</option>\
+                            </select>\
+                            <div class="invalid-feedback">\
+                                Please select an advising topic.\
+                            </div>\
+                        </div>\
+\
+                        <div class="mb-3">\
+                            <label for="format" class="form-label">\
+                                Meeting Format\
+                            </label>\
+                            <select id="format" class="form-select" required>\
+                                <option value="">Choose a format</option>\
+                                <option>In Person</option>\
+                                <option>Zoom</option>\
+                                <option>Email</option>\
+                            </select>\
+                            <div class="invalid-feedback">\
+                                Please choose a meeting format.\
+                            </div>\
+                        </div>\
+\
+                        <div class="mb-3">\
+                            <label for="details" class="form-label">\
+                                Additional Details\
+                            </label>\
+                            <textarea id="details" class="form-control"\
+                                      rows="4"\
+                                      placeholder="Describe what you need help with..."></textarea>\
+                        </div>\
+\
+                        <button type="submit" class="btn btn-danger">\
+                            Submit Request\
+                        </button>\
+                    </form>\
+\
+                    <!-- NEW: Validation and successful submission feedback -->\
+                    <div id="formSuccess" class="alert alert-success mt-4 d-none"\
+                         role="status">\
+                    </div>\
+\
+                </div>\
+            </div>\
+        </div>\
+    </div>\
+</section>\
+\
+<!-- Original Current Information -->\
+<section class="section-padding" id="updates">\
+    <div class="container">\
+        <h2 class="section-title">Current Information</h2>\
+\
+        <div class="col-lg-8 mx-auto">\
+\
+            <div class="update-item">\
+                <h4>Course Planning</h4>\
+                <p>Review degree requirements and plan upcoming semesters.</p>\
+                <a href="https://www.utah.edu/" target="_blank"\
+                   rel="noopener noreferrer">University Resources</a>\
+            </div>\
+\
+            <div class="update-item">\
+                <h4>Academic Advising</h4>\
+                <p>Discuss prerequisites, graduation requirements, and course sequencing.</p>\
+                <a href="https://eccles.utah.edu/" target="_blank"\
+                   rel="noopener noreferrer">David Eccles School of Business</a>\
+            </div>\
+\
+            <div class="update-item">\
+                <h4>Course Registration</h4>\
+                <p>Check registration dates, course availability, and prerequisites.</p>\
+                <a href="https://registrar.utah.edu/" target="_blank"\
+                   rel="noopener noreferrer">Registrar Resources</a>\
+            </div>\
+\
+        </div>\
+    </div>\
+</section>\
+\
+<!-- Original Contact Section -->\
+<section class="section-padding bg-white" id="contact">\
+    <div class="container text-center">\
+        <h2>Contact & Resources</h2>\
+        <p class="mt-3">Have questions about your OSC degree or course planning?</p>\
+        <a href="https://eccles.utah.edu/" target="_blank"\
+           rel="noopener noreferrer" class="btn btn-danger mt-2">\
+            Visit Eccles\
+        </a>\
+        <p class="mt-4">University of Utah | David Eccles School of Business</p>\
+    </div>\
+</section>\
+\
+<!-- Footer -->\
+<footer>\
+    <div class="container">\
+        <p>&copy; <span id="year"></span> OSC Student Hub</p>\
+        <a href="#home">Home</a> |\
+        <a href="#about">About</a> |\
+        <a href="#contact">Contact</a>\
+        <p><small>Operations & Supply Chain Student Resources</small></p>\
+    </div>\
+</footer>\
+\
+<script>\
+    // Automatically update copyright year\
+    document.getElementById("year").textContent =\
+        new Date().getFullYear();\
+\
+    // Smooth scrolling\
+    document.querySelectorAll('a[href^="#"]').forEach(link => \{\
+        link.addEventListener("click", function(event) \{\
+            const target = document.querySelector(this.getAttribute("href"));\
+\
+            if (target) \{\
+                event.preventDefault();\
+                target.scrollIntoView(\{ behavior: "smooth" \});\
+            \}\
+        \});\
+    \});\
+\
+    // ORIGINAL DRAFT 2 FEATURE: Searchable course table\
+    const courseSearch = document.getElementById("courseSearch");\
+    const courseRows = document.querySelectorAll("#courseTable tr");\
+    const searchResults = document.getElementById("searchResults");\
+\
+    courseSearch.addEventListener("input", function() \{\
+        const searchText = this.value.toLowerCase();\
+        let count = 0;\
+\
+        courseRows.forEach(row => \{\
+            const matches = row.textContent.toLowerCase().includes(searchText);\
+            row.style.display = matches ? "" : "none";\
+            if (matches) count++;\
+        \});\
+\
+        searchResults.textContent =\
+            "Showing " + count + " of " + courseRows.length + " courses.";\
+    \});\
+\
+    // NEW FEATURE 1: Form validation and success message\
+    const advisingForm = document.getElementById("advisingForm");\
+    const formSuccess = document.getElementById("formSuccess");\
+\
+    advisingForm.addEventListener("submit", function(event) \{\
+        event.preventDefault();\
+\
+        formSuccess.classList.add("d-none");\
+\
+        // Validate each required field\
+        const requiredFields = advisingForm.querySelectorAll("[required]");\
+        let valid = true;\
+\
+        requiredFields.forEach(field => \{\
+            if (!field.checkValidity()) \{\
+                field.classList.add("is-invalid");\
+                field.classList.remove("is-valid");\
+                valid = false;\
+            \} else \{\
+                field.classList.remove("is-invalid");\
+                field.classList.add("is-valid");\
+            \}\
+        \});\
+\
+        // Stop submission if any fields are invalid\
+        if (!valid) \{\
+            advisingForm.classList.add("was-validated");\
+            return;\
+        \}\
+\
+        // Display successful submission summary\
+        const name = document.getElementById("studentName").value.trim();\
+        const topic = document.getElementById("topic").value;\
+        const format = document.getElementById("format").value;\
+\
+        formSuccess.innerHTML =\
+            "<strong>Request completed successfully!</strong><br>" +\
+            "Thank you, " + escapeHTML(name) + ". " +\
+            "Your request about " + escapeHTML(topic) +\
+            " is prepared for a " + escapeHTML(format) +\
+            " meeting.<br><br>" +\
+            "<small>This is a demonstration. The request was not sent " +\
+            "to an advisor because this website has no backend.</small>";\
+\
+        formSuccess.classList.remove("d-none");\
+        advisingForm.reset();\
+        advisingForm.classList.remove("was-validated");\
+\
+        advisingForm.querySelectorAll(".is-valid").forEach(field => \{\
+            field.classList.remove("is-valid");\
+        \});\
+\
+        formSuccess.scrollIntoView(\{ behavior: "smooth" \});\
+    \});\
+\
+    // Escape user input before inserting into HTML\
+    function escapeHTML(text) \{\
+        const element = document.createElement("div");\
+        element.textContent = text;\
+        return element.innerHTML;\
+    \}\
+\
+    // NEW FEATURE 2: Interactive course planning decision aid\
+    const decisionForm = document.getElementById("decisionForm");\
+    const decisionResult = document.getElementById("decisionResult");\
+\
+    decisionForm.addEventListener("submit", function(event) \{\
+        event.preventDefault();\
+\
+        const goal = document.getElementById("goal").value;\
+        const completed = document.getElementById("completed").value;\
+        const workload = document.getElementById("workload").value;\
+\
+        let recommendation = "";\
+        let nextStep = "";\
+\
+        // Analyze student's academic goal\
+        if (goal === "core") \{\
+            recommendation = "Focus on remaining business core requirements.";\
+            nextStep = "Review your business core checklist and prerequisites.";\
+        \} else if (goal === "osc") \{\
+            recommendation = "Explore OSC major courses and sequencing.";\
+            nextStep = "Review OSC course prerequisites and availability.";\
+        \} else if (goal === "elective") \{\
+            recommendation = "Consider an elective related to your interests.";\
+            nextStep = "Compare elective options with your degree requirements.";\
+        \} else if (goal === "graduate") \{\
+            recommendation = "Prioritize reviewing your remaining graduation requirements.";\
+            nextStep = "Meet with an advisor to verify your graduation timeline.";\
+        \}\
+\
+        // Adjust recommendation based on completed courses\
+        if (completed === "none") \{\
+            nextStep += " Complete prerequisite planning before advanced courses.";\
+        \} else if (completed === "stats") \{\
+            nextStep += " Consider exploring analytics-related OSC coursework.";\
+        \} else if (completed === "osc") \{\
+            nextStep += " Check which advanced OSC courses are available next.";\
+        \} else if (completed === "multiple") \{\
+            nextStep += " Verify remaining requirements and course sequencing.";\
+        \}\
+\
+        // Adjust workload suggestion\
+        if (workload === "balanced") \{\
+            nextStep += " Build a balanced schedule with a mix of course types.";\
+        \} else if (workload === "challenging") \{\
+            nextStep += " Confirm your workload is manageable before registration.";\
+        \} else if (workload === "flexible") \{\
+            nextStep += " Compare course schedules and consider flexible options.";\
+        \}\
+\
+        // Display personalized recommendation\
+        decisionResult.innerHTML =\
+            "<h4>Your Planning Recommendation</h4>" +\
+            "<p><strong>Suggested direction:</strong> " +\
+            escapeHTML(recommendation) + "</p>" +\
+            "<p><strong>Next steps:</strong> " +\
+            escapeHTML(nextStep) + "</p>" +\
+            "<p><strong>Reminder:</strong> Verify your choices with an advisor.</p>";\
+\
+        decisionResult.classList.remove("d-none");\
+        decisionResult.scrollIntoView(\{ behavior: "smooth" \});\
+    \});\
+\
+</script>\
+\
+<!-- Bootstrap JavaScript -->\
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>\
+\
+</body>\
+</html>\
+}
